@@ -1,10 +1,10 @@
 # 🎓 Student Learning Style & GPA Prediction
 
-> Classifies student learning styles and predicts GPA from a study-habits survey. Team ML project deployed with Streamlit.
+> Classifies student learning styles and predicts GPA from a study-habits survey. End-to-end ML project deployed with Streamlit.
 
 Final project for the Machine Learning course at Universitas Atma Jaya Yogyakarta, built by **William Luvianus**.
 
-We ran an anonymous survey on students' study habits, learning environment and use of technology, then built two models:
+I ran an anonymous survey on students' study habits, learning environment and use of technology, then built two models:
 
 | Model | Task | Output |
 |---|---|---|
